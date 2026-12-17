@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "KONTABB • Busca NFS-e",
+  "description": "Consulta as notas emitidas por competência e exporta cópias XML para conferência local.",
+  "version": "1.0.2",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_title": "KONTABB • Buscar NFS-e emitidas" },
+  "background": { "service_worker": "acao.js" }
+}
