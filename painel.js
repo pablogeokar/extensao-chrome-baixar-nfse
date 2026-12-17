@@ -23,7 +23,7 @@
     '<label>Período de emissão<select id="mode"><option value="auto">Consultar por datas</option><option value="current">Filtro atual do portal</option></select></label>' +
     '<div class="periodo"><label>De<input type="date" id="from" required></label><label>Até<input type="date" id="to" required></label></div>' +
     '<small id="hint"></small><p><b>XML para conferência.</b> Cópia sem assinatura digital. Campos ausentes na tela podem ficar de fora.</p>' +
-    '<label class="check"><input type="checkbox" id="day">Usar o dia 01 se o portal só informar mês e ano. A estimativa ficará marcada no XML.</label></fieldset>' +
+    '<label class="check"><input type="checkbox" id="day" checked>Usar o dia 01 se o portal só informar mês e ano (necessário para importar no KONTABB). A estimativa ficará marcada no XML.</label></fieldset>' +
     '<button id="start">Buscar e baixar ZIP</button><button type="button" id="cancel" hidden>Parar busca</button></form>' +
     '<div id="status" aria-live="polite"><p id="log">Mantenha esta aba aberta durante a busca.</p><small id="stats"></small><a id="save" hidden>Baixar ZIP novamente</a></div></article>';
   root.append(template.content);
